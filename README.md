@@ -1,20 +1,21 @@
+
 # Analysis of Tropospheric Noise at Small Spatial Scales Based on GNSS Zenith Total Delay and Numerical Weather Prediction Models
 
 ## Overview
 
 This repository contains the Python scripts and processed input datasets needed to reproduce the manuscript analyses of GNSS Zenith Total Delay (ZTD) residual variability using ERA5 and HRRR numerical weather prediction products.
 
-Authors: Adeyinka Olaseinde and James Maurer.
+**Authors:** Adeyinka Olaseinde and James Maurer.
 
 The complete workflow generates 26 manuscript outputs: seven main figures, one supplementary figure, nine supplementary table files, and nine analysis CSV files.
 
 ## Repository Contents
 
-- scripts/ — Python scripts for manuscript figures, statistics, tables, and workflow execution.
-- data/Supplement_Original_Data/ — Processed ERA5 and HRRR datasets and verified GNSS station metadata.
-- requirements.txt — Python dependencies.
-- README.md — Reproduction instructions.
-- .gitignore — Excludes generated results and temporary files.
+- `scripts/` — Python scripts for manuscript figures, statistics, tables, and workflow execution.
+- `data/Supplement_Original_Data/` — Processed ERA5 and HRRR datasets and verified GNSS station metadata.
+- `requirements.txt` — Python dependencies.
+- `README.md` — Reproduction instructions.
+- `.gitignore` — Excludes generated results and temporary files.
 
 Generated manuscript outputs are intentionally excluded from GitHub.
 
@@ -47,11 +48,11 @@ Run the complete workflow:
 
 After execution, manuscript results are organized into:
 
-- manuscript_outputs/Main_Figures/ — 7 files
-- manuscript_outputs/Supplementary_Figures/ — 1 file
-- manuscript_outputs/Supplementary_Tables/ — 9 files
-- manuscript_outputs/Analysis_CSVs/ — 9 files
-- manuscript_outputs/OUTPUT_VERIFICATION_REPORT.csv — verification report
+- `manuscript_outputs/Main_Figures/` — 7 files
+- `manuscript_outputs/Supplementary_Figures/` — 1 file
+- `manuscript_outputs/Supplementary_Tables/` — 9 files
+- `manuscript_outputs/Analysis_CSVs/` — 9 files
+- `manuscript_outputs/OUTPUT_VERIFICATION_REPORT.csv` — Verification report
 
 The verification report is additional to the 26 manuscript output files.
 
@@ -75,9 +76,9 @@ The workflow generates supporting station metadata, station-spacing statistics, 
 
 ## Input Data
 
-Processed ERA5 and HRRR residual datasets and GNSS station metadata are included under data/Supplement_Original_Data/.
+Processed ERA5 and HRRR residual datasets and GNSS station metadata are included under `data/Supplement_Original_Data/`.
 
-The workflow uses repository-relative paths and does not require files from the original authors Desktop.
+The workflow uses repository-relative paths and does not require access to the authors' original local directories.
 
 ## Reproducibility Notes
 
@@ -88,12 +89,12 @@ The workflow uses repository-relative paths and does not require files from the 
 
 ## Citation
 
-Olaseinde, A., & Maurer, J. Analysis of Tropospheric Noise at Small Spatial Scales Based on GNSS Zenith Total Delay and Numerical Weather Prediction Models.
+Olaseinde A, Maurer J (2026) Analysis of Tropospheric Noise at Small Spatial Scales Based on GNSS Zenith Total Delay and Numerical Weather Prediction Models. https://github.com/AdeyinkaNew12/tropospheric-noise-ztd-nwp
 
-## Author
+## Repository Maintainer
 
-Adeyinka Olaseinde
-Department of Geological Sciences
+Adeyinka Olaseinde  
+Department of Geological Sciences  
 The University of Alabama
 
 ## License
