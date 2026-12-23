@@ -1,102 +1,160 @@
 
+
 # Analysis of Tropospheric Noise at Small Spatial Scales Based on GNSS Zenith Total Delay and Numerical Weather Prediction Models
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25545615.svg)](https://doi.org/10.5281/zenodo.25545615)
+
+**Authors:** Adeyinka Olaseinde and James Maurer
 
 ## Overview
 
-This repository contains the Python scripts and processed input datasets needed to reproduce the manuscript analyses of GNSS Zenith Total Delay (ZTD) residual variability using ERA5 and HRRR numerical weather prediction products.
+This repository provides the Python scripts, processed datasets, and computational workflow required to reproduce the manuscript analyses of Global Navigation Satellite System (GNSS) Zenith Total Delay (ZTD) residual variability using ERA5 and High-Resolution Rapid Refresh (HRRR) numerical weather prediction (NWP) products.
 
-**Authors:** Adeyinka Olaseinde and James Maurer.
+The complete workflow generates 26 manuscript-related outputs, comprising seven main figures, one supplementary figure, nine supplementary table files, and nine analysis CSV files.
 
-The complete workflow generates 26 manuscript outputs: seven main figures, one supplementary figure, nine supplementary table files, and nine analysis CSV files.
+A versioned release of the code and data is permanently archived on Zenodo to support reproducibility, long-term accessibility, and formal citation.
+
+**Archived release:** v1.0.1  
+**DOI:** https://doi.org/10.5281/zenodo.25545615
 
 ## Repository Contents
 
-- `scripts/` — Python scripts for manuscript figures, statistics, tables, and workflow execution.
+- `scripts/` — Python scripts for statistical analyses, figure generation, supplementary tables, and workflow execution.
 - `data/Supplement_Original_Data/` — Processed ERA5 and HRRR datasets and verified GNSS station metadata.
-- `requirements.txt` — Python dependencies.
-- `README.md` — Reproduction instructions.
-- `.gitignore` — Excludes generated results and temporary files.
+- `requirements.txt` — Python package dependencies.
+- `README.md` — Documentation and reproduction instructions.
+- `.gitignore` — Excludes generated outputs and temporary files.
+- `LICENSE` — Repository licensing information.
 
-Generated manuscript outputs are intentionally excluded from GitHub.
+Generated manuscript outputs are intentionally excluded from the GitHub repository and can be reproduced using the provided workflow.
 
-## Requirements
+## Software Requirements
 
 Python 3.11 or newer is recommended.
 
-Install the dependencies:
+The principal Python dependencies include:
 
-    python3 -m pip install -r requirements.txt
+- NumPy
+- Pandas
+- Matplotlib
+- SciPy
+- Scikit-learn
+- Cartopy
+- PyProj
+- python-docx
+- openpyxl
 
-Dependencies include NumPy, Pandas, Matplotlib, SciPy, Scikit-learn, Cartopy, PyProj, python-docx, and openpyxl.
+All required Python packages are specified in `requirements.txt`.
 
-## Reproduce the Manuscript
+## Reproducing the Manuscript Results
 
-Clone the repository:
+### 1. Clone the repository
 
-    git clone https://github.com/AdeyinkaNew12/tropospheric-noise-ztd-nwp.git
-    cd tropospheric-noise-ztd-nwp
+```bash
+git clone https://github.com/AdeyinkaNew12/tropospheric-noise-ztd-nwp.git
+cd tropospheric-noise-ztd-nwp
+```
 
-Install the dependencies:
+### 2. Install dependencies
 
-    python3 -m pip install -r requirements.txt
+```bash
+python3 -m pip install -r requirements.txt
+```
 
-Run the complete workflow:
+### 3. Execute the complete workflow
 
-    python3 scripts/run_all.py
+```bash
+python3 scripts/run_all.py
+```
+
+The workflow executes the manuscript analysis scripts and organizes the generated figures, supplementary tables, and analysis files into their corresponding output directories.
+
+For version-specific reproducibility, use the archived v1.0.1 release available through Zenodo.
 
 ## Generated Outputs
 
-After execution, manuscript results are organized into:
+Upon successful execution, the workflow generates the following outputs:
 
-- `manuscript_outputs/Main_Figures/` — 7 files
-- `manuscript_outputs/Supplementary_Figures/` — 1 file
-- `manuscript_outputs/Supplementary_Tables/` — 9 files
-- `manuscript_outputs/Analysis_CSVs/` — 9 files
-- `manuscript_outputs/OUTPUT_VERIFICATION_REPORT.csv` — Verification report
+| Output directory or file | Description | Number of files |
+|---|---|---:|
+| `manuscript_outputs/Main_Figures/` | Main manuscript figures | 7 |
+| `manuscript_outputs/Supplementary_Figures/` | Supplementary figure | 1 |
+| `manuscript_outputs/Supplementary_Tables/` | Supplementary tables | 9 |
+| `manuscript_outputs/Analysis_CSVs/` | Supporting analysis datasets | 9 |
+| **Total manuscript outputs** | | **26** |
 
-The verification report is additional to the 26 manuscript output files.
+An additional verification report is generated at:
+
+`manuscript_outputs/OUTPUT_VERIFICATION_REPORT.csv`
+
+This report is separate from the 26 manuscript-related output files.
 
 ## Main Figures
 
-1. Figure 1 — Global GNSS station location map.
-2. Figure 2 — ERA5 GNSS–NWP ZTD comparison.
-3. Figure 3 — ERA5 residual time series.
-4. Figure 4 — HRRR GNSS–NWP ZTD comparison.
-5. Figure 5 — HRRR residual time series.
-6. Figure 6 — Spatial residual variability.
-7. Figure 7 — Temporal residual variability.
+| Figure | Description |
+|---|---|
+| Figure 1 | Global distribution of GNSS stations |
+| Figure 2 | ERA5 GNSS–NWP ZTD comparison |
+| Figure 3 | ERA5 ZTD residual time series |
+| Figure 4 | HRRR GNSS–NWP ZTD comparison |
+| Figure 5 | HRRR ZTD residual time series |
+| Figure 6 | Spatial variability of ZTD residuals |
+| Figure 7 | Temporal variability of ZTD residuals |
 
 ## Supplementary Figure
 
-Figure S8 — Topographic maps of the GNSS station study regions.
+**Figure S8:** Topographic maps of the GNSS station study regions.
 
-## Supplementary Tables and Analysis CSVs
+## Supplementary Tables and Analysis Files
 
-The workflow generates supporting station metadata, station-spacing statistics, observation summaries, station-level metrics, and model-comparison results.
+The workflow generates supplementary tables and supporting analysis datasets, including:
+
+- GNSS station metadata.
+- Station-spacing statistics.
+- Observation summaries.
+- Station-level statistical metrics.
+- Spatial and temporal variability results.
+- Numerical weather prediction model comparison results.
 
 ## Input Data
 
-Processed ERA5 and HRRR residual datasets and GNSS station metadata are included under `data/Supplement_Original_Data/`.
+The processed ERA5 and HRRR datasets and associated GNSS station metadata required for the manuscript analyses are provided in:
 
-The workflow uses repository-relative paths and does not require access to the authors' original local directories.
+`data/Supplement_Original_Data/`
 
-## Reproducibility Notes
+The computational workflow uses repository-relative paths and does not require access to the authors' original local directories.
 
-- Generated figures, tables, and analysis outputs remain on the computer running the workflow and are excluded from GitHub.
-- The supplementary topographic map may require internet access to retrieve terrain imagery.
-- The workflow passed a clean Git-snapshot execution test using an existing Python environment.
-- Installation of all dependencies on a fresh computer has not yet been independently verified.
+## Reproducibility and Verification
+
+- The complete workflow passed a clean Git-snapshot execution test using an existing Python environment.
+- Generated figures, tables, and analysis files are stored locally and excluded from version control.
+- The supplementary topographic figure may require internet access to retrieve terrain imagery.
+- Installation of all dependencies in a fresh computing environment has not yet been independently verified.
+- The archived Zenodo release provides a fixed, version-specific record of the code and data used for reproducibility.
+
+## Code and Data Availability
+
+The source code and processed datasets are publicly available through GitHub and archived on Zenodo.
+
+- **GitHub repository:** https://github.com/AdeyinkaNew12/tropospheric-noise-ztd-nwp
+- **Zenodo archive:** https://doi.org/10.5281/zenodo.25545615
+- **Archived version:** v1.0.1
+
+The Zenodo archive provides a persistent digital object identifier (DOI) for long-term accessibility and citation.
 
 ## Citation
 
-Olaseinde A, Maurer J (2026) Analysis of Tropospheric Noise at Small Spatial Scales Based on GNSS Zenith Total Delay and Numerical Weather Prediction Models. https://github.com/AdeyinkaNew12/tropospheric-noise-ztd-nwp
+If you use the code or datasets provided in this repository, please cite the archived release:
+
+Olaseinde A, Maurer J (2026) Analysis of tropospheric noise at small spatial scales based on GNSS zenith total delay and numerical weather prediction models: code and data (version v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25545615
 
 ## Repository Maintainer
 
-Adeyinka Olaseinde  
+**Adeyinka Olaseinde**  
 Department of Geological Sciences  
-The University of Alabama
+The University of Alabama  
+Tuscaloosa, Alabama, USA
 
 ## License
 
-See the LICENSE file for applicable licensing terms.
+See the [LICENSE](LICENSE) file for applicable licensing terms.
